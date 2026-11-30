@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.12.7](https://github.com/sondresjolyst/garge-operator/compare/v1.12.6...v1.12.7) (2026-11-30)
+
+
+### Dependencies
+
+* **docker:** update mcr.microsoft.com/dotnet/aspnet from bc0d665 to ca396ec ([4d8b401](https://github.com/sondresjolyst/garge-operator/commit/4d8b4010b9ef322c05d7489e1be73fe5ad0cd380))
+* **docker:** update mcr.microsoft.com/dotnet/sdk from 65f3c7c to 2794448 ([4d8b401](https://github.com/sondresjolyst/garge-operator/commit/4d8b4010b9ef322c05d7489e1be73fe5ad0cd380))
+
 ## [1.12.6](https://github.com/sondresjolyst/garge-operator/compare/v1.12.5...v1.12.6) (2026-11-22)
 
 
