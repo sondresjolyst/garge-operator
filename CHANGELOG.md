@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.12.8](https://github.com/sondresjolyst/garge-operator/compare/v1.12.7...v1.12.8) (2026-12-13)
+
+
+### Dependencies
+
+* **docker:** update mcr.microsoft.com/dotnet/aspnet from 529e320 to ec42ae2 ([1ff7555](https://github.com/sondresjolyst/garge-operator/commit/1ff7555db51de42c6f74a998495ec205d1423fde))
+* **docker:** update mcr.microsoft.com/dotnet/sdk from df45bb8 to 6a14ece ([1ff7555](https://github.com/sondresjolyst/garge-operator/commit/1ff7555db51de42c6f74a998495ec205d1423fde))
+* **nuget:** update Serilog.AspNetCore from 11.0.0 to 11.0.1 ([f394d72](https://github.com/sondresjolyst/garge-operator/commit/f394d728554f92707ce6ebe97d84ee11ca8e985e))
+* **nuget:** update Serilog.Settings.Configuration from 11.0.0 to 11.0.1 ([f394d72](https://github.com/sondresjolyst/garge-operator/commit/f394d728554f92707ce6ebe97d84ee11ca8e985e))
+* **nuget:** update Serilog.Sinks.Console from 6.1.1 to 6.1.2 ([f394d72](https://github.com/sondresjolyst/garge-operator/commit/f394d728554f92707ce6ebe97d84ee11ca8e985e))
+* **nuget:** update xunit.v3 from 4.0.3 to 4.0.4 ([f394d72](https://github.com/sondresjolyst/garge-operator/commit/f394d728554f92707ce6ebe97d84ee11ca8e985e))
+
 ## [1.12.7](https://github.com/sondresjolyst/garge-operator/compare/v1.12.6...v1.12.7) (2026-12-06)
 
 
