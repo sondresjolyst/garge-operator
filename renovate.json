@@ -2,5 +2,13 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "github>sondresjolyst/si-renovate-config"
+  ],
+  "packageRules": [
+    {
+      "description": "MQTTnet.Extensions.ManagedClient has no 5.x release, so MQTTnet 5 waits for approval on the dependency dashboard",
+      "matchPackageNames": ["MQTTnet", "MQTTnet.Extensions.ManagedClient"],
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    }
   ]
 }
