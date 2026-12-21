@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.12.9](https://github.com/sondresjolyst/garge-operator/compare/v1.12.8...v1.12.9) (2026-12-20)
+
+
+### Dependencies
+
+* **docker:** update mcr.microsoft.com/dotnet/aspnet from ec42ae2 to 5cc5fe8 ([ab26ae9](https://github.com/sondresjolyst/garge-operator/commit/ab26ae9c0216435cc59a9283083a848bb6a7df70))
+* **docker:** update mcr.microsoft.com/dotnet/sdk from 6a14ece to 2a66030 ([ab26ae9](https://github.com/sondresjolyst/garge-operator/commit/ab26ae9c0216435cc59a9283083a848bb6a7df70))
+* **nuget:** update Microsoft.AspNetCore.SignalR.Client from 11.0.0 to 11.0.1 ([12ed112](https://github.com/sondresjolyst/garge-operator/commit/12ed112a9efa259798488c11e3d152c301d899b9))
+* **nuget:** update Microsoft.Extensions.Hosting from 11.0.0 to 11.0.1 ([12ed112](https://github.com/sondresjolyst/garge-operator/commit/12ed112a9efa259798488c11e3d152c301d899b9))
+* **nuget:** update Microsoft.Extensions.Http from 11.0.0 to 11.0.1 ([12ed112](https://github.com/sondresjolyst/garge-operator/commit/12ed112a9efa259798488c11e3d152c301d899b9))
+
 ## [1.12.8](https://github.com/sondresjolyst/garge-operator/compare/v1.12.7...v1.12.8) (2026-12-13)
 
 
