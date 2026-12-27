@@ -50,7 +50,7 @@ jobs:
     permissions:
       contents: read
       packages: read
-    uses: equinor/ops-actions/.github/workflows/docker.yml@c27f515e0c14fd87b41d29d04e8b4d9e8082e63a # v9.44.3
+    uses: equinor/ops-actions/.github/workflows/docker.yml@35dbfde978e6083f2d4cf0b5a45435be5eb69c6d # v9.44.4
     secrets:
       DOCKER_PASSWORD: ${{ secrets.DOCKER_PASSWORD }}
     with:
