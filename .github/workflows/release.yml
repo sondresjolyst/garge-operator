@@ -81,7 +81,7 @@ jobs:
     if: ${{ always() && needs.get-tag.result == 'success' && needs.deploy-prod.result == 'success' }}
     permissions:
       contents: read
-    uses: sondresjolyst/garge/.github/workflows/update-chart.yml@main
+    uses: sondresjolyst/garge/.github/workflows/update-chart.yml@7f48d943bf8cfdb62418569428d2a96b9a386eaa # main
     secrets:
       GARGE_PAT: ${{ secrets.GARGE_PAT }}
     with:
